@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M&P Logística y Transporte S.R.L</title>
+
+    <style>
+        body {
+            text-align: center;
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f2f2f2;
+            color: #333;
+        }
+
+        header {
+            background-color: #1f3a5f;
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        section {
+            background-color: white;
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #1f3a5f;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        button {
+            background-color: #e67e22;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #d35400;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="logo-mp.png" alt="M&P Logística y Transporte S.R.L" style="max-width:200px; margin-bottom:20px;">
+        <h1>M&P Logística y Transporte S.R.L</h1>
+        <p>Soluciones logísticas eficientes y seguras</p>
+    </header>
+
+    <section>
+        <h2>Quiénes somos</h2>
+        <p>
+            M&P Logística y Transporte S.R.L es una empresa dedicada a brindar servicios de transporte y logística,
+            enfocada en la responsabilidad, el cumplimiento y la eficiencia en cada operación.
+        </p>
+    </section>
+
+    <section>
+        <h2>Nuestros servicios</h2>
+        <ul>
+            <li>Transporte de mercadería</li>
+            <li>Viajes directos y con recorrido</li>
+            <li>Distribución en CABA, Gran Buenos Aires e interior del país</li>
+            <li>Logística personalizada para empresas</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Zonas de trabajo y tarifas</h2>
+        <table style="width:100%; border-collapse:collapse;">
+            <tr style="background:#f2f2f2;">
+                <th style="padding:10px; border:1px solid #ddd;">Zona</th>
+                <th style="padding:10px; border:1px solid #ddd;">Tipo de viaje</th>
+                <th style="padding:10px; border:1px solid #ddd;">Tarifa</th>
+            </tr>
+            <tr>
+                <td style="padding:10px; border:1px solid #ddd;">Oeste / Norte / CABA</td>
+                <td style="padding:10px; border:1px solid #ddd;">Directo</td>
+                <td style="padding:10px; border:1px solid #ddd;">$450.000</td>
+            </tr>
+            <tr>
+                <td style="padding:10px; border:1px solid #ddd;">Oeste / Norte / CABA</td>
+                <td style="padding:10px; border:1px solid #ddd;">Con recorrido</td>
+                <td style="padding:10px; border:1px solid #ddd;">$480.000</td>
+            </tr>
+            <tr>
+                <td style="padding:10px; border:1px solid #ddd;">Zona Sur</td>
+                <td style="padding:10px; border:1px solid #ddd;">Directo</td>
+                <td style="padding:10px; border:1px solid #ddd;">$460.000</td>
+            </tr>
+            <tr>
+                <td style="padding:10px; border:1px solid #ddd;">Zona Sur</td>
+                <td style="padding:10px; border:1px solid #ddd;">Con recorrido</td>
+                <td style="padding:10px; border:1px solid #ddd;">$490.000</td>
+            </tr>
+            <tr>
+                <td style="padding:10px; border:1px solid #ddd;">Petión, Cañuelas / Campana, Zárate / Hudson, La Plata / Guernica, San Vicente</td>
+                <td style="padding:10px; border:1px solid #ddd;">Directo</td>
+                <td style="padding:10px; border:1px solid #ddd;">$550.000</td>
+            </tr>
+        </table>
+        <p style="margin-top:15px;"><strong>Viajes al interior del país:</strong> tarifas a convenir.</p>
+    </section>
+
+    <section>
+        <h2>Flota</h2>
+        <ul>
+            <li>Chasis furgón: 8, 10 y 12 pallets</li>
+            <li>Chasis con frío: 8, 10 y 12 pallets</li>
+            <li>Semi de 28 pallets</li>
+            <li>Semi de 24 a 33 pallets</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Contacto</h2>
+        <p>Para consultas comerciales y cotizaciones, comuníquese con M&P Logística y Transporte S.R.L.</p>
+        <p><strong>Email:</strong> <a href="mailto:logistica.mp24@gmail.com">logistica.mp24@gmail.com</a></p>
+        <p><strong>WhatsApp:</strong> <a href="https://wa.me/5491126184094" target="_blank">+54 9 11 2618‑4094</a></p>
+        <button onclick="contactar()">Solicitar cotización</button>
+    </section>
+
+    <footer>
+        © 2026 - M&P Logística y Transporte S.R.L
+    </footer>
+
+    <script>
+        function contactar() {
+            alert("Gracias por contactarse con M&P Logística y Transporte S.R.L. A la brevedad nos comunicaremos con usted.");
+        }
+    </script>
+
+</body>
+</html>
